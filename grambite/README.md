@@ -63,6 +63,6 @@ python3 grambite_fleet.py
 
 - Probe 29 Nov 2026: bot hidup, gate lolos (akun utama), menu lengkap.
 - Naruto: 10/100 iklan earn, 10/10 iklan WD (WD TERBUKA), saldo 0,00 Gram, referral 0 (fleet masih gate).
-- Fleet 29/29 daftar pakai ref Naruto, join 6/6 channel publik, request Dev Channel terkirim semua — semua GATED (menunggu approve admin Dev Channel). Dijadwalkan retry CHECK harian via cron.
-- Konoha: (link diisi setelah posting)
+- Fleet 29/29 daftar pakai ref Naruto, join 8/8 channel (6 publik + 2 extra: @smartupdate011, @xyronwallet), request Dev Channel terkirim semua — semua GATED (menunggu approve admin Dev Channel). Retry CHECK harian via cron.
+- Konoha: https://t.me/c/3719779597/2420
 - Dipantau: approve Dev Channel fleet → referral Naruto naik? → saldo fleet → min WD (kalau bot menampilkannya setelah ada saldo) → WD pertama + bukti on-chain.
