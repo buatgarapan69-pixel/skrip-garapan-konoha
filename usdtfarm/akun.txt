@@ -1,0 +1,9 @@
+# contoh daftar akun untuk usdtfarm_fleet.py
+# 1 nama akun per baris. Tiap nama = 1 file session di folder sesi/
+# (mis. baris "AkunKedua" -> sesi/AkunKedua.session, dibuat otomatis saat
+# login pertama — Telethon minta nomor HP + kode OTP akun itu).
+# Baris kosong dan baris diawali # diabaikan.
+# GANTI contoh di bawah dengan nama akun kamu sendiri.
+# AkunUtama
+# AkunKedua
+# AkunKetiga
