@@ -39,6 +39,9 @@ Panduan lengkap Termux ada di [TERMUX.md](TERMUX.md).
 | MasaBox | `masabox/` | Gratis, min WD 25 STAR — WD belum terbukti |
 | TopNod | `topnod/` | Gratis, daftar pakai email sementara |
 | ZENTRA Finance | `zentra/` | Gratis (mode Beta simulasi), XP → $ZNT — payout belum terbukti |
+| BallStrike | `ballstrike/` | Gratis, main kriket 5 bola/hari, min WD 1.000 BTX = 0,1 GRAM — WD pertama 0,1 GRAM **TERBUKTI LANDING** (3 Des 2026) |
+| VerseX / Egg Empire | `versex/` | Gratis, mining EGGS, min WD 500.000 EGGS = 0,05 GRAM — WD belum terbukti |
+| WRIT FI (testnet) | `writ/` | Gratis, testnet opsi BTC (GIWA Sepolia), butuh gas faucet + connect X — payout belum terbukti |
 | JackKegs | `jackkegs/` | Gratis, farming 8 jam, min WD 0,2 GRAM — WD belum terbukti |
 | Pyramid of Gods | `pyramid-of-gods/` | Gratis, klaim tugas, min WD 0,1 GRAM — WD belum terbukti |
 | Paket Awal (tools) | `paket-awal/` | Tools pembantu + tutorial Termux (bukan garapan) |
