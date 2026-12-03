@@ -44,6 +44,8 @@ Panduan lengkap Termux ada di [TERMUX.md](TERMUX.md).
 | WRIT FI (testnet) | `writ/` | Gratis, testnet opsi BTC (GIWA Sepolia), butuh gas faucet + connect X — payout belum terbukti |
 | JackKegs | `jackkegs/` | Gratis, farming 8 jam, min WD 0,2 GRAM — WD belum terbukti |
 | Pyramid of Gods | `pyramid-of-gods/` | Gratis, klaim tugas, min WD 0,1 GRAM — WD belum terbukti |
+| AveDrop | `avedrop/` | Gratis, stake 18,2 AVE dapat 0,02 USDT/hari (lock 30 hari), min WD 1 USDT — WD belum terbukti |
+| Giftlee | `giftlee/` | Gratis, Free Case + Daily Wheel, min WD 0,1 GRAM — WD 0,1 GRAM **TERBUKTI LANDING** (3 Des 2026) |
 | Paket Awal (tools) | `paket-awal/` | Tools pembantu + tutorial Termux (bukan garapan) |
 
 ## Aturan main
