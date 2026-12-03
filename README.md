@@ -39,6 +39,8 @@ Panduan lengkap Termux ada di [TERMUX.md](TERMUX.md).
 | MasaBox | `masabox/` | Gratis, min WD 25 STAR — WD belum terbukti |
 | TopNod | `topnod/` | Gratis, daftar pakai email sementara |
 | ZENTRA Finance | `zentra/` | Gratis (mode Beta simulasi), XP → $ZNT — payout belum terbukti |
+| JackKegs | `jackkegs/` | Gratis, farming 8 jam, min WD 0,2 GRAM — WD belum terbukti |
+| Pyramid of Gods | `pyramid-of-gods/` | Gratis, klaim tugas, min WD 0,1 GRAM — WD belum terbukti |
 | Paket Awal (tools) | `paket-awal/` | Tools pembantu + tutorial Termux (bukan garapan) |
 
 ## Aturan main
